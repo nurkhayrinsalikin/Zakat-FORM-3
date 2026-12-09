@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#795548">
+<title>Zakat | Pendidikan Islam Tingkatan 3</title>
+<style>
+:root{--green:#795548;--green2:#5b8fb9;--mint:#e8f1fa;--cream:#fff7f8;--gold:#d98ca7;--ink:#40343a;--muted:#776b72;--white:#fff;--line:#ead9e0;--shadow:0 12px 32px rgba(121,85,72,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}button,input,select,textarea{font:inherit}button{cursor:pointer}.container{width:min(1120px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(251,247,237,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:68px}.brand{font-weight:850;color:var(--green);letter-spacing:.3px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.navlinks a{font-size:.9rem;color:var(--ink);text-decoration:none;font-weight:650}.navlinks a:hover{color:var(--green2)}.menu-btn{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;padding:7px 11px}.hero{padding:68px 0 50px;background:radial-gradient(circle at 85% 20%,#f7dfe8 0,transparent 32%),linear-gradient(135deg,#fff4f1,#eaf2fb)}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:36px}.eyebrow{color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:1.8px;font-size:.78rem}.hero h1{font-size:clamp(2.6rem,6vw,5rem);line-height:1.04;color:var(--green);margin:12px 0}.hero p{max-width:620px;color:var(--muted);font-size:1.08rem}.hero-art{min-height:270px;border-radius:30px;background:linear-gradient(145deg,#795548,#5b8fb9 68%,#d98ca7);display:grid;place-items:center;color:#fff;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.2);border-radius:50%;width:260px;height:260px}.hero-art:after{width:350px;height:350px}.coin{font-size:6rem;z-index:1;filter:drop-shadow(0 10px 12px #063c2c)}.hero-art small{position:absolute;bottom:24px;z-index:1;letter-spacing:2px;color:#ffe5ee}.btn{border:0;border-radius:12px;padding:12px 19px;font-weight:800;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;transition:.2s}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:var(--green2);transform:translateY(-1px)}.btn-outline{background:transparent;color:var(--green);border:1px solid var(--green)}.btn-soft{background:var(--mint);color:var(--green)}.btn:disabled{opacity:.55;cursor:not-allowed}.section{padding:62px 0}.section-head{text-align:center;max-width:720px;margin:0 auto 30px}.section-head h2{color:var(--green);font-size:clamp(1.8rem,4vw,2.6rem);margin:5px 0}.section-head p{color:var(--muted);margin:0}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:var(--shadow)}.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.icon{font-size:2rem}.card h3{color:var(--green);margin:8px 0}.muted{color:var(--muted)}.notice{padding:14px 17px;border-left:4px solid var(--gold);background:#fff0f4;border-radius:10px;color:#795548}.register-wrap{max-width:650px;margin:auto}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field label{display:block;font-weight:750;margin-bottom:6px}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid #d9c8d0;border-radius:11px;background:#fff;color:var(--ink)}.field textarea{min-height:110px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus{outline:3px solid #f6dce6;border-color:var(--green2)}.status{margin-top:12px;font-weight:700}.hidden{display:none!important}.student-pill{display:inline-flex;background:var(--mint);color:var(--green);padding:7px 12px;border-radius:99px;font-weight:750;font-size:.9rem}.arabic{font-family:"Noto Naskh Arabic","Amiri","Traditional Arabic",serif;font-size:1.75rem;line-height:2.1;text-align:right;direction:rtl;color:#60483f;background:#f5edf1;border-radius:14px;padding:18px}.source{font-size:.88rem;color:var(--muted)}.asnaf-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.asnaf-card{border:1px solid var(--line);background:white;border-radius:17px;padding:18px;text-align:left;min-height:150px;box-shadow:var(--shadow);transition:.2s}.asnaf-card:hover{transform:translateY(-3px);border-color:var(--gold)}.asnaf-card strong{display:block;color:var(--green);font-size:1.05rem;margin:8px 0}.asnaf-detail{margin-top:18px;min-height:90px}.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}.tab{border:1px solid var(--line);background:white;padding:10px 16px;border-radius:99px;font-weight:750;color:var(--green)}.tab.active{background:var(--green);color:white}.quiz-box{max-width:760px;margin:auto}.question{font-size:1.2rem;font-weight:800;margin:0 0 16px}.options{display:grid;gap:10px}.option{border:1px solid var(--line);background:white;border-radius:12px;padding:12px 14px;text-align:left;color:var(--ink)}.option:hover{border-color:var(--green2);background:var(--mint)}.option.selected{border-color:var(--green);background:var(--mint);font-weight:800}.feedback{padding:12px;border-radius:12px;margin-top:14px}.good{background:#e8f1fa;color:#365f7c}.bad{background:#fff0f4;color:#89556a}.progress{height:9px;background:#e8f1fa;border-radius:99px;overflow:hidden;margin:14px 0}.progress span{display:block;height:100%;width:0;background:var(--gold);transition:.3s}.match-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-items:center;margin:10px 0}.match-row select{padding:11px;border:1px solid var(--line);border-radius:10px;background:white}.tf-statement{font-size:1.15rem;font-weight:800;min-height:70px}.scoreboard{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.score-tile{background:var(--mint);border-radius:14px;padding:15px;text-align:center}.score-tile strong{display:block;font-size:1.6rem;color:var(--green)}footer{background:#594139;color:#fff3f6;padding:30px 0;text-align:center}footer small{color:#f4dce5}.divider{height:1px;background:var(--line);margin:20px 0}.tag{display:inline-block;background:#fce8ef;color:#89566a;border-radius:99px;padding:4px 10px;font-size:.78rem;font-weight:800}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:220px}.grid-3{grid-template-columns:1fr 1fr}.asnaf-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:16px 4%;border-bottom:1px solid var(--line)}.navlinks.open{display:grid;grid-template-columns:1fr 1fr}.menu-btn{display:block}}
+@media(max-width:560px){.grid-3,.grid-2,.form-grid,.scoreboard{grid-template-columns:1fr}.hero{padding:45px 0}.section{padding:45px 0}.asnaf-grid{grid-template-columns:1fr 1fr}.card{padding:18px}.match-row{grid-template-columns:1fr}.navlinks.open{grid-template-columns:1fr 1fr}}
+
+/* Tema baharu: coklat lembut + biru + merah jambu */
+.topbar{background:rgba(255,247,248,.94)}
+.brand span{color:#d98ca7}
+.hero-art{background:linear-gradient(145deg,#795548 0%,#5b8fb9 62%,#d98ca7 100%)}
+.btn-primary{background:#795548;color:#fff}
+.btn-primary:hover{background:#5b8fb9}
+.btn-outline{color:#795548;border-color:#b98f9f}
+.btn-soft,.student-pill,.score-tile{background:#e8f1fa;color:#526f88}
+.tab.active{background:#5b8fb9;color:#fff;border-color:#5b8fb9}
+.asnaf-card:hover,.option:hover{border-color:#d98ca7;background:#fff7fa}
+.progress span{background:#d98ca7}
+.register-wrap .card{border-top:5px solid #d98ca7}
+.tag{background:#fce8ef;color:#89566a}
+footer{background:#594139;color:#fff3f6}
+@media(max-width:800px){.navlinks{background:#fff7f8}}
+
+</style>
+</head>
+<body>
+<header class="topbar">
+ <div class="container nav">
+  <a class="brand" href="#utama">ILMU<span>•</span>ISLAM</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+  <nav class="navlinks" id="navLinks">
+   <a href="#pengenalan">Pengenalan</a><a href="#dalil">Dalil</a><a href="#asnaf">Asnaf</a><a href="#hikmah">Hikmah</a><a href="#aktiviti">Aktiviti</a><a href="#kuiz">Kuiz</a>
+  </nav>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="utama">
+ <div class="container hero-grid">
+  <div>
+   <div class="eyebrow">Pendidikan Islam • Tingkatan 3 • Bidang Ibadah</div>
+   <h1>Kenali<br>Zakat</h1>
+   <p>Memahami kewajipan zakat, golongan yang layak menerimanya dan hikmah pensyariatannya dalam kehidupan.</p>
+   <a class="btn btn-primary" href="#daftar">Mula Pembelajaran <span>→</span></a>
+   <div style="margin-top:18px"><span class="tag">Standard Pembelajaran 4.16.1 • 4.16.4 • 4.16.5</span></div>
+  </div>
+  <div class="hero-art" aria-label="Ilustrasi zakat"><div class="coin">☪</div><small>ILMU • AMAL • SEJAHTERA</small></div>
+ </div>
+</section>
+
+<section class="section" id="daftar">
+ <div class="container register-wrap">
+  <div class="section-head"><div class="eyebrow">Sebelum bermula</div><h2>Pendaftaran Murid</h2><p>Masukkan maklumat untuk memulakan sesi pembelajaran.</p></div>
+  <div class="card">
+   <div id="registerForm">
+    <div class="form-grid">
+     <div class="field"><label for="studentName">Nama murid</label><input id="studentName" type="text" maxlength="80" placeholder="Nama penuh" required></div>
+     <div class="field"><label for="studentClass">Kelas</label><select id="studentClass" required><option value="">Pilih kelas</option><option>3 Amanah</option><option>3 Bestari</option><option>3 Cekal</option></select></div>
+    </div>
+    <p class="source">Pilihan kelas boleh diubah dalam kod HTML mengikut kelas sebenar.</p>
+    <button class="btn btn-primary" id="registerBtn">Daftar & Mula Belajar</button>
+    <div class="status" id="registerStatus" role="status"></div>
+   </div>
+   <div id="welcomeBox" class="hidden">
+    <span class="student-pill" id="studentPill"></span>
+    <h3>Selamat datang!</h3><p class="muted">Pendaftaran sesi ini berjaya. Semoga pembelajaran memberi manfaat.</p>
+    <button class="btn btn-outline" id="changeStudent">Tukar Maklumat</button>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="pengenalan">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Standard Pembelajaran 4.16.1</div><h2>Pengenalan Zakat</h2><p>Kenali maksud dan hukum zakat sebagai salah satu kewajipan dalam Islam.</p></div>
+  <div class="grid-2">
+   <article class="card"><div class="icon">📖</div><h3>Maksud Zakat</h3><p>Mengeluarkan sebahagian daripada harta tertentu untuk diberikan kepada golongan tertentu dengan syarat-syarat tertentu.</p></article>
+   <article class="card"><div class="icon">⚖️</div><h3>Hukum Zakat</h3><p>Zakat ialah <strong>wajib</strong> ditunaikan oleh orang Islam yang memenuhi syarat-syaratnya.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="dalil" style="background:#f9edf2">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Standard Pembelajaran 4.16.1</div><h2>Dalil Naqli</h2><p>Dalil daripada al-Quran dan hadis berkaitan kewajipan zakat.</p></div>
+  <div class="grid-2">
+   <article class="card"><span class="tag">Al-Quran</span><h3>Surah al-Baqarah, ayat 43</h3><div class="arabic" lang="ar">وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ</div><p><strong>Maksud:</strong> Dan dirikanlah solat serta tunaikanlah zakat.</p><p class="source">Sumber: Surah al-Baqarah, 2:43.</p></article>
+   <article class="card"><span class="tag">Hadis</span><h3>Lima perkara asas dalam Islam</h3><div class="arabic" lang="ar">بُنِيَ الْإِسْلَامُ عَلَى خَمْسٍ: شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلَاةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ</div><p><strong>Maksud:</strong> Islam dibina atas lima perkara, iaitu mengucap dua kalimah syahadah, mendirikan solat, menunaikan zakat, mengerjakan haji dan berpuasa pada bulan Ramadan.</p><p class="source">Sumber: Hadis riwayat al-Bukhari dan Muslim (Muttafaq Alaih).</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="asnaf">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Standard Pembelajaran 4.16.4</div><h2>8 Golongan Asnaf</h2><p>Tekan setiap kad untuk membaca penerangan golongan yang layak menerima zakat.</p></div>
+  <div class="asnaf-grid" id="asnafGrid"></div>
+  <div class="card asnaf-detail" id="asnafDetail"><strong>Pilih kad asnaf</strong><p class="muted">Penerangan akan dipaparkan di sini.</p></div>
+ </div>
+</section>
+
+<section class="section" id="hikmah" style="background:#f9edf2">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Standard Pembelajaran 4.16.5</div><h2>Hikmah Pensyariatan Zakat</h2><p>Zakat membawa kebaikan kepada individu, keluarga dan masyarakat.</p></div>
+  <div class="tabs" id="hikmahTabs"><button class="tab active" data-tab="individu">Individu</button><button class="tab" data-tab="keluarga">Keluarga</button><button class="tab" data-tab="masyarakat">Masyarakat</button></div>
+  <div class="card" id="hikmahContent"></div>
+ </div>
+</section>
+
+<section class="section" id="aplikasi">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Penghayatan</div><h2>Zakat dalam Kehidupan</h2><p>Pengetahuan tentang zakat membimbing kita untuk prihatin dan membantu golongan yang memerlukan.</p></div>
+  <div class="grid-3">
+   <article class="card"><div class="icon">🤝</div><h3>Prihatin</h3><p>Mengambil berat tentang keadaan golongan fakir dan miskin.</p></article>
+   <article class="card"><div class="icon">💚</div><h3>Pemurah</h3><p>Memupuk sikap pemurah dan menjauhi sifat bakhil.</p></article>
+   <article class="card"><div class="icon">🏘️</div><h3>Bersatu</h3><p>Mengamalkan sikap saling membantu dan mengeratkan ukhuwah.</p></article>
+  </div>
+  <div class="notice" style="margin-top:18px">Buku teks halaman 139 turut memaparkan pusat pungutan zakat dan urusan pembayaran zakat sebagai contoh institusi pengurusan zakat.</div>
+ </div>
+</section>
+
+<section class="section" id="aktiviti" style="background:#f9edf2">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Uji kefahaman</div><h2>Aktiviti Interaktif</h2><p>Lengkapkan aktiviti berikut untuk mengukuhkan pemahaman tentang zakat.</p></div>
+  <div class="grid-2">
+   <article class="card"><h3>Aktiviti 1 • Padanan Asnaf</h3><p class="muted">Padankan nama asnaf dengan penerangan yang betul.</p><div id="matching"></div><button class="btn btn-primary" id="checkMatch">Semak Padanan</button><div id="matchResult" class="status"></div></article>
+   <article class="card"><h3>Aktiviti 2 • Betul atau Salah</h3><p class="muted">Baca pernyataan dan pilih jawapan.</p><div class="tf-statement" id="tfStatement"></div><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-soft" id="trueBtn">Betul</button><button class="btn btn-soft" id="falseBtn">Salah</button><button class="btn btn-outline" id="nextTf">Seterusnya</button></div><div id="tfFeedback" class="status"></div><p class="source" id="tfCount"></p></article>
+  </div>
+  <article class="card" style="margin-top:18px"><h3>Aktiviti 3 • Soalan KBAT</h3><p>Ali melihat terdapat golongan miskin di kawasan tempat tinggalnya yang memerlukan bantuan untuk memenuhi keperluan harian. Berdasarkan pengetahuan anda tentang zakat, jelaskan bagaimana pensyariatan zakat dapat membantu golongan tersebut dan apakah kesannya terhadap masyarakat Islam?</p><div class="field"><label for="kbatAnswer">Jawapan anda</label><textarea id="kbatAnswer" placeholder="Taip jawapan anda di sini..."></textarea></div><button class="btn btn-primary" id="showKbat">Lihat cadangan jawapan</button><div id="kbatModel" class="notice hidden" style="margin-top:14px">Zakat membantu golongan miskin memenuhi keperluan asas. Pensyariatan zakat juga mengeratkan ukhuwah, memupuk sikap saling membantu dan merapatkan jurang antara golongan kaya dengan golongan miskin.</div></article>
+ </div>
+</section>
+
+<section class="section" id="kuiz">
+ <div class="container">
+  <div class="section-head"><div class="eyebrow">Penilaian kendiri</div><h2>Kuiz Zakat</h2><p>Jawab 10 soalan untuk menguji kefahaman anda.</p></div>
+  <div class="card quiz-box">
+   <div class="row" style="display:flex;justify-content:space-between;gap:10px"><strong id="quizCounter">Soalan 1 daripada 10</strong><span class="student-pill" id="quizStudent">Murid</span></div>
+   <div class="progress"><span id="quizProgress"></span></div>
+   <p class="question" id="quizQuestion"></p>
+   <div class="options" id="quizOptions"></div>
+   <div id="quizFeedback"></div>
+   <div style="display:flex;justify-content:space-between;gap:10px;margin-top:18px"><button class="btn btn-outline" id="restartQuiz">Mula Semula</button><button class="btn btn-primary" id="nextQuestion" disabled>Seterusnya</button></div>
+   <div id="quizResult" class="hidden" style="margin-top:20px">
+    <div class="scoreboard"><div class="score-tile"><strong id="finalScore">0/10</strong>Markah</div><div class="score-tile"><strong id="finalPercent">0%</strong>Peratus</div><div class="score-tile"><strong id="finalLevel">-</strong>Pencapaian</div></div>
+    <p id="resultMessage"></p><button class="btn btn-primary" id="saveScore">Simpan Markah</button><div id="saveStatus" class="status"></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer><div class="container"><strong>ZAKAT • PENDIDIKAN ISLAM TINGKATAN 3</strong><br><small>Bahan pembelajaran interaktif berdasarkan buku teks Pendidikan Islam Tingkatan 3, halaman 137–139.</small></div></footer>
+
+<script>
+// Masukkan URL Web App Google Apps Script selepas menerbitkan Code.gs.
+// Jika dibiarkan kosong, website masih boleh digunakan tetapi rekod tidak dihantar ke Google Sheets.
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz_sRreTFMyTnVmNz_ikOVgLhYOiUgEbXR8PyeZaShhtoayrRr6bwL6IpxSgHfjhjuB/exec";
+
+const asnaf = [
+ ["Fakir","Orang yang tiada harta atau pekerjaan, atau mempunyai pendapatan tetapi tidak mencukupi keperluan asas diri dan tanggungan."],
+ ["Miskin","Orang yang mempunyai harta atau pekerjaan tetapi pendapatannya tidak mencukupi keperluan asas diri dan tanggungan."],
+ ["Amil","Orang yang dilantik oleh pemerintah untuk mengurus dan mengutip zakat."],
+ ["Muallaf","Orang yang baharu memeluk agama Islam."],
+ ["Riqab (Hamba)","Golongan hamba yang ingin memerdekakan diri mereka."],
+ ["Gharimin (Orang yang Berhutang)","Orang yang berhutang untuk keperluan asas diri serta tanggungan dan tidak mampu membayarnya."],
+ ["Fisabilillah","Orang yang berjuang pada jalan Allah SWT."],
+ ["Ibnu Sabil","Orang yang bermusafir dengan tujuan yang diharuskan syarak tetapi terputus bekalan dalam perjalanan."]
+];
+const hikmah = {
+ individu:["Mendidik jiwa supaya bersifat pemurah serta menjauhi sifat bakhil.","Melahirkan sifat taat kepada perintah Allah SWT.","Mendapat keredaan Allah SWT."],
+ keluarga:["Membersihkan harta daripada sifat hasad dengki dan iri hati terhadap golongan kaya.","Sebagai sumber modal bagi golongan miskin untuk menjana ekonomi keluarga.","Meringankan beban golongan yang memerlukan.","Meningkatkan keimanan golongan muallaf terhadap Islam."],
+ masyarakat:["Mengeratkan ikatan ukhuwah dan kasih sayang sesama Islam.","Merapatkan jurang perbezaan antara golongan kaya dengan golongan miskin.","Saling membantu antara satu sama lain.","Meningkatkan syiar Islam."]
+};
+const quiz = [
+ {q:"Apakah hukum menunaikan zakat?",o:["Sunat","Wajib","Harus","Makruh"],a:1,e:"Hukum zakat ialah wajib."},
+ {q:"Apakah maksud zakat?",o:["Memberikan semua harta kepada orang lain","Mengeluarkan sebahagian harta tertentu kepada golongan tertentu dengan syarat tertentu","Menyimpan harta untuk kegunaan sendiri","Memberikan hadiah kepada keluarga"],a:1,e:"Zakat ialah mengeluarkan sebahagian daripada harta tertentu untuk golongan tertentu dengan syarat tertentu."},
+ {q:"Surah apakah yang menjadi dalil perintah menunaikan zakat dalam ayat yang dipelajari?",o:["Surah al-Fatihah","Surah al-Ikhlas","Surah al-Baqarah","Surah al-Kauthar"],a:2,e:"Dalil tersebut ialah Surah al-Baqarah, ayat 43."},
+ {q:"Berapakah bilangan golongan asnaf yang layak menerima zakat?",o:["Lima","Enam","Tujuh","Lapan"],a:3,e:"Terdapat lapan golongan asnaf."},
+ {q:"Siapakah yang dimaksudkan dengan amil?",o:["Orang yang baru memeluk Islam","Orang yang dilantik untuk mengurus dan mengutip zakat","Orang yang bermusafir","Orang yang berhutang"],a:1,e:"Amil ialah orang yang dilantik oleh pemerintah untuk mengurus dan mengutip zakat."},
+ {q:"Golongan yang baharu memeluk agama Islam dikenali sebagai...",o:["Muallaf","Riqab","Ibnu Sabil","Gharimin"],a:0,e:"Muallaf ialah orang yang baharu memeluk agama Islam."},
+ {q:"Apakah maksud Ibnu Sabil?",o:["Orang yang mengutip zakat","Orang yang berjuang pada jalan Allah","Orang yang bermusafir dan terputus bekalan","Orang yang tidak mempunyai pekerjaan"],a:2,e:"Ibnu Sabil ialah orang yang bermusafir dengan tujuan yang diharuskan syarak tetapi terputus bekalan."},
+ {q:"Yang manakah merupakan hikmah zakat kepada individu?",o:["Merapatkan jurang kaya dan miskin","Mendidik jiwa supaya pemurah","Meningkatkan ekonomi negara sahaja","Menghapuskan semua hutang"],a:1,e:"Zakat mendidik jiwa supaya bersifat pemurah dan menjauhi sifat bakhil."},
+ {q:"Antara berikut, yang manakah hikmah zakat kepada masyarakat?",o:["Mengeratkan ukhuwah dan kasih sayang","Menambahkan sifat bakhil","Menggalakkan persaingan tidak sihat","Mengasingkan golongan kaya dan miskin"],a:0,e:"Zakat mengeratkan ikatan ukhuwah dan kasih sayang sesama Islam."},
+ {q:"Hadis yang dipelajari menerangkan Islam dibina atas berapa perkara?",o:["Tiga","Empat","Lima","Enam"],a:2,e:"Hadis tersebut menyatakan lima perkara asas dalam Islam."}
+];
+
+const $ = id => document.getElementById(id);
+
+// Semua kandungan pembelajaran dikunci sehingga pendaftaran berjaya.
+const learningSections = ["pengenalan", "dalil", "asnaf", "hikmah", "aplikasi", "aktiviti", "kuiz"];
+function lockLearning() {
+  learningSections.forEach(id => $(id).classList.add("hidden"));
+}
+function unlockLearning() {
+  learningSections.forEach(id => $(id).classList.remove("hidden"));
+}
+lockLearning();
+$("menuBtn").addEventListener("click",()=>$("navLinks").classList.toggle("open"));
+document.querySelectorAll(".navlinks a").forEach(a=>a.addEventListener("click",()=>$("navLinks").classList.remove("open")));
+
+asnaf.forEach((item,i)=>{
+ const b=document.createElement("button"); b.className="asnaf-card"; b.innerHTML=`<span class="icon">${["🌾","🏠","📋","🌱","🕊️","🤲","⭐","🧳"][i]}</span><strong>${i+1}. ${item[0]}</strong><span class="muted">Tekan untuk mengetahui maksud</span>`;
+ b.addEventListener("click",()=>{$("asnafDetail").innerHTML=`<span class="tag">Asnaf ${i+1}</span><h3>${item[0]}</h3><p>${item[1]}</p>`;}); $("asnafGrid").appendChild(b);
+});
+function showHikmah(key){$("hikmahContent").innerHTML=`<h3>${key[0].toUpperCase()+key.slice(1)}</h3><ul>${hikmah[key].map(x=>`<li>${x}</li>`).join("")}</ul>`;}
+showHikmah("individu");
+$("hikmahTabs").addEventListener("click",e=>{if(e.target.dataset.tab){document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===e.target));showHikmah(e.target.dataset.tab);}});
+
+let student=null, latestScore=null;
+function setStudent(name,klass){
+ student={name,klass};
+ $("studentPill").textContent=`${name} • ${klass}`;
+ $("quizStudent").textContent=name;
+ $("registerForm").classList.add("hidden");
+ $("welcomeBox").classList.remove("hidden");
+ unlockLearning();
+}
+$("registerBtn").addEventListener("click",async()=>{
+ const name=$("studentName").value.trim(), klass=$("studentClass").value, status=$("registerStatus");
+ if(!name||!klass){status.textContent="Sila isi nama dan pilih kelas.";status.style.color="#a33";return;}
+ const btn=$("registerBtn");btn.disabled=true;btn.textContent="Sedang mendaftar...";
+ if(GOOGLE_SCRIPT_URL==="MASUKKAN_URL_WEB_APP_ANDA"){setStudent(name,klass);status.textContent="Pendaftaran sesi berjaya pada peranti ini. Sambungan Google Sheets belum ditetapkan.";status.style.color="#8a6721";btn.disabled=false;btn.textContent="Daftar & Mula Belajar";return;}
+ try{
+  await sendToSheet({action:"register",name,klass});
+  setStudent(name,klass);status.textContent="Pendaftaran berjaya direkodkan.";status.style.color="green";
+ }catch(err){status.textContent="Pendaftaran ke Google Sheets gagal. Semak URL Web App dan cuba semula.";status.style.color="#a33";}
+ btn.disabled=false;btn.textContent="Daftar & Mula Belajar";
+});
+$("changeStudent").addEventListener("click",()=>{
+ $("welcomeBox").classList.add("hidden");
+ $("registerForm").classList.remove("hidden");
+ lockLearning();
+ document.getElementById("daftar").scrollIntoView({behavior:"smooth"});
+});
+function sendToSheet(data){return new Promise((resolve,reject)=>{
+ const callback="cb_"+Date.now()+"_"+Math.floor(Math.random()*10000);
+ const script=document.createElement("script");const timeout=setTimeout(()=>finish(new Error("timeout")),12000);
+ function finish(err,result){clearTimeout(timeout);delete window[callback];script.remove();err?reject(err):resolve(result);}
+ window[callback]=result=>{if(result&&result.success)finish(null,result);else finish(new Error(result?.message||"failed"));};
+ const params=new URLSearchParams({...data,callback});script.src=GOOGLE_SCRIPT_URL+"?"+params.toString();script.onerror=()=>finish(new Error("network"));document.body.appendChild(script);
+ });}
+
+// Aktiviti padanan
+const matchOptions=[...asnaf].map(x=>x[0]).sort(()=>Math.random()-.5);
+$("matching").innerHTML=asnaf.map((x,i)=>`<div class="match-row"><strong>${x[1]}</strong><select data-answer="${i}"><option value="">Pilih asnaf</option>${matchOptions.map(v=>`<option value="${v}">${v}</option>`).join("")}</select></div>`).join("");
+$("checkMatch").addEventListener("click",()=>{let score=0;document.querySelectorAll("#matching select").forEach((s,i)=>{if(s.value===asnaf[i][0])score++;});$("matchResult").textContent=`Markah padanan: ${score}/8`;});
+
+// Betul atau salah
+const tf=[["Zakat hukumnya wajib.",true],["Amil ialah orang yang baharu memeluk Islam.",false],["Terdapat lapan golongan asnaf.",true],["Ibnu Sabil ialah orang yang bermusafir dan terputus bekalan.",true],["Zakat boleh mengeratkan ukhuwah masyarakat.",true]];
+let tfIndex=0,tfAnswered=false;
+function showTf(){$("tfStatement").textContent=tf[tfIndex][0];$("tfCount").textContent=`Pernyataan ${tfIndex+1} daripada ${tf.length}`;$("tfFeedback").textContent="";tfAnswered=false;}
+function answerTf(v){if(tfAnswered)return;tfAnswered=true;const ok=v===tf[tfIndex][1];$("tfFeedback").textContent=ok?"Betul! Jawapan anda tepat.":"Belum tepat. Cuba fahami semula pernyataan ini."; $("tfFeedback").style.color=ok?"green":"#a33";}
+$("trueBtn").addEventListener("click",()=>answerTf(true));$("falseBtn").addEventListener("click",()=>answerTf(false));$("nextTf").addEventListener("click",()=>{tfIndex=(tfIndex+1)%tf.length;showTf();});showTf();
+$("showKbat").addEventListener("click",()=>{if(!$("kbatAnswer").value.trim()){alert("Sila tulis jawapan terlebih dahulu.");return;}$("kbatModel").classList.remove("hidden");});
+
+// Kuiz
+let qIndex=0,answers=[],selected=null;
+function renderQuestion(){
+ const q=quiz[qIndex];$("quizCounter").textContent=`Soalan ${qIndex+1} daripada ${quiz.length}`;$("quizProgress").style.width=`${qIndex/quiz.length*100}%`;$("quizQuestion").textContent=q.q;$("quizOptions").innerHTML="";$("quizFeedback").innerHTML="";$("nextQuestion").disabled=true;selected=null;
+ q.o.forEach((opt,i)=>{const b=document.createElement("button");b.className="option";b.textContent=String.fromCharCode(65+i)+". "+opt;b.addEventListener("click",()=>chooseAnswer(i,b));$("quizOptions").appendChild(b);});
+}
+function chooseAnswer(i,btn){if(selected!==null)return;selected=i;const q=quiz[qIndex],ok=i===q.a;answers[qIndex]=ok?1:0;document.querySelectorAll(".option").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("selected");});$("quizFeedback").innerHTML=`<div class="feedback ${ok?"good":"bad"}">${ok?"Betul!":"Jawapan belum tepat."} ${q.e}</div>`;$("nextQuestion").disabled=false;$("nextQuestion").textContent=qIndex===quiz.length-1?"Lihat Keputusan":"Seterusnya";}
+$("nextQuestion").addEventListener("click",()=>{if(qIndex<quiz.length-1){qIndex++;renderQuestion();}else showResult();});
+function showResult(){const score=answers.reduce((a,b)=>a+b,0);latestScore=score;$("quizProgress").style.width="100%";$("quizQuestion").textContent="Kuiz selesai!";$("quizOptions").innerHTML="";$("quizFeedback").innerHTML="";$("nextQuestion").classList.add("hidden");$("quizResult").classList.remove("hidden");$("finalScore").textContent=`${score}/10`;$("finalPercent").textContent=`${score*10}%`;$("finalLevel").textContent=score>=8?"Cemerlang":score>=5?"Baik":"Perlu usaha";$("resultMessage").textContent=score>=8?"Tahniah! Anda menguasai kandungan pembelajaran dengan baik.":"Teruskan usaha dan ulang kaji nota sebelum mencuba semula.";}
+function resetQuiz(){qIndex=0;answers=[];selected=null;$("quizResult").classList.add("hidden");$("nextQuestion").classList.remove("hidden");$("nextQuestion").textContent="Seterusnya";renderQuestion();}
+$("restartQuiz").addEventListener("click",resetQuiz);
+$("saveScore").addEventListener("click",async()=>{if(!student){$("saveStatus").textContent="Sila daftar nama dan kelas terlebih dahulu.";return;}if(GOOGLE_SCRIPT_URL==="MASUKKAN_URL_WEB_APP_ANDA"){$("saveStatus").textContent="URL Google Apps Script belum ditetapkan. Markah dipaparkan tetapi belum disimpan.";return;}try{await sendToSheet({action:"score",name:student.name,klass:student.klass,score:latestScore});$("saveStatus").textContent="Markah berjaya disimpan."; }catch(e){$("saveStatus").textContent="Tidak berjaya menyimpan markah. Cuba semula."; }});
+renderQuestion();
+</script>
+</body>
+</html>
